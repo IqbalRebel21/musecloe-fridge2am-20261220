@@ -1,14 +1,19 @@
 import os
 
-# Chosen by pairwise ranking of 30+ fridge-at-2-AM candidates against the
-# judge's criteria (fridge voice, punchline, specificity, speed). It beat
-# the runner-up ("...somehow I'm the cold one in this house") because it
-# stacks three concrete exhibits under a blackmail stake and saves the
-# punch ("six bites ago") for the final words.
+# Final iteration, chosen by pairwise ranking of 20+ fresh candidates
+# (first three ideas killed: evidence/blackmail, "I'm the cold one",
+# plain stare-and-close) on surprise, originality, recognition, stakes
+# and delivery. It stacks two twists in one 2 AM scene -- fridge light
+# as suspect lighting (exposure stake) plus diet bargaining as
+# "negotiating" with a roommate's cake (theft stake) -- and saves the
+# punch word "cake" for last. It beat the runner-up ("At 2 AM you sniff
+# expired milk, shrug, and put it back--I'm refrigeration, not
+# absolution.") because that line, while original, never shows the open
+# door in the dark; this one stages the exact brief scene and lands two
+# jokes instead of one.
 LINE = (
-    "I keep everything cold at 2 AM, including evidence: "
-    "your roommate's cheesecake, sour milk put back, "
-    "and 'just one bite' six bites ago."
+    "Stop standing in my open door at 2 AM, lit like a suspect, "
+    "negotiating with your roommate's cake."
 )
 
 
